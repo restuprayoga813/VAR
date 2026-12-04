@@ -1,0 +1,26 @@
+{
+  "name": "var-merpati-balap",
+  "version": "1.0.0",
+  "description": "VAR lomba merpati balap: tayangan ulang video per frame",
+  "main": "main.js",
+  "author": "Penyelenggara",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "build": {
+    "appId": "id.var.merpati",
+    "productName": "VAR Merpati Balap",
+    "files": ["main.js", "index.html", "icons/**", "build/**"],
+    "win": {"target": ["nsis", "portable"]},
+    "mac": {"target": "dmg"},
+    "linux": {"target": "AppImage"}
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  }
+}
